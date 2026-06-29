@@ -17,7 +17,7 @@ The dashboard was built end-to-end: raw data → Power Query transformation → 
 
 ### Page 1 — Executive Sales Overview
 
-![Executive Sales Overview](Executive_summary_Final_Unfiltered.png)
+![Executive Sales Overview](screenshots/Executive_summary_Final_Unfiltered.png)
 
 The entry point for executive stakeholders. Four KPI cards surface the headline metrics (Total Revenue, Total Customers, Average Order Value, Total Orders) with a revenue trend indicator showing 88.7% growth over the period.
 
@@ -31,7 +31,7 @@ The entry point for executive stakeholders. Four KPI cards surface the headline 
 
 ### Page 2 — Customer Behaviour & Segmentation
 
-![Customer Behaviour & Segmentation](Customer_Insights_Final_Unfiltered.png)
+![Customer Behaviour & Segmentation](screenshots/Customer_Insights_Final_Unfiltered.png)
 
 The analytical centrepiece of the dashboard. This page implements a full **RFM (Recency, Frequency, Monetary) segmentation model** built entirely in DAX, not a pre-built Power BI feature.
 
@@ -73,7 +73,7 @@ The Customer Engagement Segments chart plots Recency (x-axis) against Frequency 
 
 ### Page 3 — Product Performance & Inventory Insights
 
-![Product Performance & Inventory Insights](Product_and_Inventory_Final_Unfiltered.png)
+![Product Performance & Inventory Insights](screenshots/Product_and_Inventory_Final_Unfiltered.png)
 
 Three KPIs anchor the page: 11M Gross Units Sold, 4.5% Return Rate, and £1.1M Revenue Lost to Returns. The return rate metric required negative-quantity detection in DAX:
 
@@ -87,7 +87,7 @@ DIVIDE(
 
 **Pareto Analysis — Revenue Concentration by Product:**
 
-![Pareto Analysis](Pareto_Analysis_unfiltered.png)
+![Pareto Analysis](screenshots/Pareto_Analysis_unfiltered.png)
 
 The Pareto chart uses a dual-axis combination visual: Total Revenue bars (left axis) with a cumulative Revenue % line (right axis). The 80% threshold line is marked, confirming that a small number of SKUs generate the majority of revenue, consistent with the Pareto principle.
 
@@ -113,7 +113,7 @@ Pareto 80% = 0.8
 
 ## Data Model
 
-![Data Model](Data model showing Date Table integration.png)
+![Data Model](screenshots/Data model showing Date Table integration.png)
 
 The model follows a **star schema** with four tables and a separate measures table:
 
